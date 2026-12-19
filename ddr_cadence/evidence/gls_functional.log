@@ -1,0 +1,1029 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Nov 11, 2026 at 16:39:57 IST
+xrun
+	-64bit
+	-timescale 1ns/1ps
+	-define GLS
+	-notimingchecks
+	outputs/ddr_controller_netlist.v
+	-v /home/cmos/Downloads/CANXL/saed90nm.v
+	tb/tb_ddr.v
+	-top tb_ddr
+	-access +rwc
+	-input scripts/probe_gls.tcl
+	-l logs/gls.log
+DEFINE gpdk045_sc		$STDCELL/gsclib045
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,47): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/gsclib045' (cds.lib command ignored).
+DEFINE gpdk45_iolib		$STDCELL/giolib045
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,48): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/giolib045' (cds.lib command ignored).
+DEFINE globalfoundries /home/install/FOUNDRY/globalfoundries
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,64): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries' (cds.lib command ignored).
+DEFINE gf180mcu /home/install/FOUNDRY/gf180mcu
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,65): cds.lib Invalid path '/home/install/FOUNDRY/gf180mcu' (cds.lib command ignored).
+DEFINE globalfoundries-pdk /home/install/FOUNDRY/globalfoundries-pdk
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,66): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk' (cds.lib command ignored).
+DEFINE 180MCU_SPICE_DATA /home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,67): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA' (cds.lib command ignored).
+DEFINE imported_sram_lib /home/cmos/Downloads/array_29june_new
+|
+xrun: *W,DLCPTH (/home/install/IC618/share/cdssetup/cds.lib,6): cds.lib Invalid path '/home/cmos/Downloads/array_29june_new' (cds.lib command ignored).
+DEFINE mohan11 /home/cmos/mohan11
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,5): cds.lib Invalid path '/home/cmos/mohan11' (cds.lib command ignored).
+DEFINE pes920 /home/cmos/pes920
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,6): cds.lib Invalid path '/home/cmos/pes920' (cds.lib command ignored).
+DEFINE lab /home/cmos/lab
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,7): cds.lib Invalid path '/home/cmos/lab' (cds.lib command ignored).
+DEFINE lab1 /home/cmos/lab1
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,8): cds.lib Invalid path '/home/cmos/lab1' (cds.lib command ignored).
+DEFINE labe /home/cmos/labe
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,9): cds.lib Invalid path '/home/cmos/labe' (cds.lib command ignored).
+DEFINE labebe /home/cmos/labebe
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,10): cds.lib Invalid path '/home/cmos/labebe' (cds.lib command ignored).
+DEFINE exam /home/cmos/exam
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,11): cds.lib Invalid path '/home/cmos/exam' (cds.lib command ignored).
+DEFINE aryan /home/cmos/aryan
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,12): cds.lib Invalid path '/home/cmos/aryan' (cds.lib command ignored).
+DEFINE new123 /home/cmos/new123
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,13): cds.lib Invalid path '/home/cmos/new123' (cds.lib command ignored).
+DEFINE nnm /home/cmos/nnm
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,14): cds.lib Invalid path '/home/cmos/nnm' (cds.lib command ignored).
+DEFINE ec088 /home/cmos/ec088
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,15): cds.lib Invalid path '/home/cmos/ec088' (cds.lib command ignored).
+DEFINE exam2 /home/cmos/exam2
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,16): cds.lib Invalid path '/home/cmos/exam2' (cds.lib command ignored).
+DEFINE week6 /home/cmos/week6
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,17): cds.lib Invalid path '/home/cmos/week6' (cds.lib command ignored).
+DEFINE ORANGE /home/cmos/ORANGE
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,18): cds.lib Invalid path '/home/cmos/ORANGE' (cds.lib command ignored).
+DEFINE orange_problem /home/cmos/orange_problem
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,19): cds.lib Invalid path '/home/cmos/orange_problem' (cds.lib command ignored).
+DEFINE EC252 /home/cmos/EC252
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,20): cds.lib Invalid path '/home/cmos/EC252' (cds.lib command ignored).
+DEFINE Dhanya_EC340 /home/cmos/Dhanya_EC340
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,21): cds.lib Invalid path '/home/cmos/Dhanya_EC340' (cds.lib command ignored).
+DEFINE PES1UG25EC812 /home/cmos/Documents/PES1UG25EC812
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,22): cds.lib Invalid path '/home/cmos/Documents/PES1UG25EC812' (cds.lib command ignored).
+DEFINE 336 /home/cmos/336
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,24): cds.lib Invalid path '/home/cmos/336' (cds.lib command ignored).
+DEFINE mohanyt /home/vlsilab/mohanyt
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,25): cds.lib Invalid path '/home/vlsilab/mohanyt' (cds.lib command ignored).
+DEFINE gpdk045_sc		$STDCELL/gsclib045
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,47): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/gsclib045' (cds.lib command ignored).
+DEFINE gpdk45_iolib		$STDCELL/giolib045
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,48): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/giolib045' (cds.lib command ignored).
+DEFINE globalfoundries /home/install/FOUNDRY/globalfoundries
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,64): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries' (cds.lib command ignored).
+DEFINE gf180mcu /home/install/FOUNDRY/gf180mcu
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,65): cds.lib Invalid path '/home/install/FOUNDRY/gf180mcu' (cds.lib command ignored).
+DEFINE globalfoundries-pdk /home/install/FOUNDRY/globalfoundries-pdk
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,66): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk' (cds.lib command ignored).
+DEFINE 180MCU_SPICE_DATA /home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,67): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA' (cds.lib command ignored).
+DEFINE imported_sram_lib /home/cmos/Downloads/array_29june_new
+|
+xrun: *W,DLCPTH (/home/install/IC618/share/cdssetup/cds.lib,6): cds.lib Invalid path '/home/cmos/Downloads/array_29june_new' (cds.lib command ignored).
+DEFINE mohan11 /home/cmos/mohan11
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,5): cds.lib Invalid path '/home/cmos/mohan11' (cds.lib command ignored).
+DEFINE pes920 /home/cmos/pes920
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,6): cds.lib Invalid path '/home/cmos/pes920' (cds.lib command ignored).
+DEFINE lab /home/cmos/lab
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,7): cds.lib Invalid path '/home/cmos/lab' (cds.lib command ignored).
+DEFINE lab1 /home/cmos/lab1
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,8): cds.lib Invalid path '/home/cmos/lab1' (cds.lib command ignored).
+DEFINE labe /home/cmos/labe
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,9): cds.lib Invalid path '/home/cmos/labe' (cds.lib command ignored).
+DEFINE labebe /home/cmos/labebe
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,10): cds.lib Invalid path '/home/cmos/labebe' (cds.lib command ignored).
+DEFINE exam /home/cmos/exam
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,11): cds.lib Invalid path '/home/cmos/exam' (cds.lib command ignored).
+DEFINE aryan /home/cmos/aryan
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,12): cds.lib Invalid path '/home/cmos/aryan' (cds.lib command ignored).
+DEFINE new123 /home/cmos/new123
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,13): cds.lib Invalid path '/home/cmos/new123' (cds.lib command ignored).
+DEFINE nnm /home/cmos/nnm
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,14): cds.lib Invalid path '/home/cmos/nnm' (cds.lib command ignored).
+DEFINE ec088 /home/cmos/ec088
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,15): cds.lib Invalid path '/home/cmos/ec088' (cds.lib command ignored).
+DEFINE exam2 /home/cmos/exam2
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,16): cds.lib Invalid path '/home/cmos/exam2' (cds.lib command ignored).
+DEFINE week6 /home/cmos/week6
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,17): cds.lib Invalid path '/home/cmos/week6' (cds.lib command ignored).
+DEFINE ORANGE /home/cmos/ORANGE
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,18): cds.lib Invalid path '/home/cmos/ORANGE' (cds.lib command ignored).
+DEFINE orange_problem /home/cmos/orange_problem
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,19): cds.lib Invalid path '/home/cmos/orange_problem' (cds.lib command ignored).
+DEFINE EC252 /home/cmos/EC252
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,20): cds.lib Invalid path '/home/cmos/EC252' (cds.lib command ignored).
+DEFINE Dhanya_EC340 /home/cmos/Dhanya_EC340
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,21): cds.lib Invalid path '/home/cmos/Dhanya_EC340' (cds.lib command ignored).
+DEFINE PES1UG25EC812 /home/cmos/Documents/PES1UG25EC812
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,22): cds.lib Invalid path '/home/cmos/Documents/PES1UG25EC812' (cds.lib command ignored).
+DEFINE 336 /home/cmos/336
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,24): cds.lib Invalid path '/home/cmos/336' (cds.lib command ignored).
+DEFINE mohanyt /home/vlsilab/mohanyt
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,25): cds.lib Invalid path '/home/vlsilab/mohanyt' (cds.lib command ignored).
+DEFINE gpdk045_sc		$STDCELL/gsclib045
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,47): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/gsclib045' (cds.lib command ignored).
+DEFINE gpdk45_iolib		$STDCELL/giolib045
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,48): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/giolib045' (cds.lib command ignored).
+DEFINE globalfoundries /home/install/FOUNDRY/globalfoundries
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,64): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries' (cds.lib command ignored).
+DEFINE gf180mcu /home/install/FOUNDRY/gf180mcu
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,65): cds.lib Invalid path '/home/install/FOUNDRY/gf180mcu' (cds.lib command ignored).
+DEFINE globalfoundries-pdk /home/install/FOUNDRY/globalfoundries-pdk
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,66): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk' (cds.lib command ignored).
+DEFINE 180MCU_SPICE_DATA /home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,67): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA' (cds.lib command ignored).
+DEFINE imported_sram_lib /home/cmos/Downloads/array_29june_new
+|
+xrun: *W,DLCPTH (/home/install/IC618/share/cdssetup/cds.lib,6): cds.lib Invalid path '/home/cmos/Downloads/array_29june_new' (cds.lib command ignored).
+DEFINE mohan11 /home/cmos/mohan11
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,5): cds.lib Invalid path '/home/cmos/mohan11' (cds.lib command ignored).
+DEFINE pes920 /home/cmos/pes920
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,6): cds.lib Invalid path '/home/cmos/pes920' (cds.lib command ignored).
+DEFINE lab /home/cmos/lab
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,7): cds.lib Invalid path '/home/cmos/lab' (cds.lib command ignored).
+DEFINE lab1 /home/cmos/lab1
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,8): cds.lib Invalid path '/home/cmos/lab1' (cds.lib command ignored).
+DEFINE labe /home/cmos/labe
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,9): cds.lib Invalid path '/home/cmos/labe' (cds.lib command ignored).
+DEFINE labebe /home/cmos/labebe
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,10): cds.lib Invalid path '/home/cmos/labebe' (cds.lib command ignored).
+DEFINE exam /home/cmos/exam
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,11): cds.lib Invalid path '/home/cmos/exam' (cds.lib command ignored).
+DEFINE aryan /home/cmos/aryan
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,12): cds.lib Invalid path '/home/cmos/aryan' (cds.lib command ignored).
+DEFINE new123 /home/cmos/new123
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,13): cds.lib Invalid path '/home/cmos/new123' (cds.lib command ignored).
+DEFINE nnm /home/cmos/nnm
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,14): cds.lib Invalid path '/home/cmos/nnm' (cds.lib command ignored).
+DEFINE ec088 /home/cmos/ec088
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,15): cds.lib Invalid path '/home/cmos/ec088' (cds.lib command ignored).
+DEFINE exam2 /home/cmos/exam2
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,16): cds.lib Invalid path '/home/cmos/exam2' (cds.lib command ignored).
+DEFINE week6 /home/cmos/week6
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,17): cds.lib Invalid path '/home/cmos/week6' (cds.lib command ignored).
+DEFINE ORANGE /home/cmos/ORANGE
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,18): cds.lib Invalid path '/home/cmos/ORANGE' (cds.lib command ignored).
+DEFINE orange_problem /home/cmos/orange_problem
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,19): cds.lib Invalid path '/home/cmos/orange_problem' (cds.lib command ignored).
+DEFINE EC252 /home/cmos/EC252
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,20): cds.lib Invalid path '/home/cmos/EC252' (cds.lib command ignored).
+DEFINE Dhanya_EC340 /home/cmos/Dhanya_EC340
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,21): cds.lib Invalid path '/home/cmos/Dhanya_EC340' (cds.lib command ignored).
+DEFINE PES1UG25EC812 /home/cmos/Documents/PES1UG25EC812
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,22): cds.lib Invalid path '/home/cmos/Documents/PES1UG25EC812' (cds.lib command ignored).
+DEFINE 336 /home/cmos/336
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,24): cds.lib Invalid path '/home/cmos/336' (cds.lib command ignored).
+DEFINE mohanyt /home/vlsilab/mohanyt
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,25): cds.lib Invalid path '/home/vlsilab/mohanyt' (cds.lib command ignored).
+DEFINE gpdk045_sc		$STDCELL/gsclib045
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,47): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/gsclib045' (cds.lib command ignored).
+DEFINE gpdk45_iolib		$STDCELL/giolib045
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,48): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/giolib045' (cds.lib command ignored).
+DEFINE globalfoundries /home/install/FOUNDRY/globalfoundries
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,64): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries' (cds.lib command ignored).
+DEFINE gf180mcu /home/install/FOUNDRY/gf180mcu
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,65): cds.lib Invalid path '/home/install/FOUNDRY/gf180mcu' (cds.lib command ignored).
+DEFINE globalfoundries-pdk /home/install/FOUNDRY/globalfoundries-pdk
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,66): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk' (cds.lib command ignored).
+DEFINE 180MCU_SPICE_DATA /home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,67): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA' (cds.lib command ignored).
+DEFINE imported_sram_lib /home/cmos/Downloads/array_29june_new
+|
+xrun: *W,DLCPTH (/home/install/IC618/share/cdssetup/cds.lib,6): cds.lib Invalid path '/home/cmos/Downloads/array_29june_new' (cds.lib command ignored).
+DEFINE mohan11 /home/cmos/mohan11
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,5): cds.lib Invalid path '/home/cmos/mohan11' (cds.lib command ignored).
+DEFINE pes920 /home/cmos/pes920
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,6): cds.lib Invalid path '/home/cmos/pes920' (cds.lib command ignored).
+DEFINE lab /home/cmos/lab
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,7): cds.lib Invalid path '/home/cmos/lab' (cds.lib command ignored).
+DEFINE lab1 /home/cmos/lab1
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,8): cds.lib Invalid path '/home/cmos/lab1' (cds.lib command ignored).
+DEFINE labe /home/cmos/labe
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,9): cds.lib Invalid path '/home/cmos/labe' (cds.lib command ignored).
+DEFINE labebe /home/cmos/labebe
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,10): cds.lib Invalid path '/home/cmos/labebe' (cds.lib command ignored).
+DEFINE exam /home/cmos/exam
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,11): cds.lib Invalid path '/home/cmos/exam' (cds.lib command ignored).
+DEFINE aryan /home/cmos/aryan
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,12): cds.lib Invalid path '/home/cmos/aryan' (cds.lib command ignored).
+DEFINE new123 /home/cmos/new123
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,13): cds.lib Invalid path '/home/cmos/new123' (cds.lib command ignored).
+DEFINE nnm /home/cmos/nnm
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,14): cds.lib Invalid path '/home/cmos/nnm' (cds.lib command ignored).
+DEFINE ec088 /home/cmos/ec088
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,15): cds.lib Invalid path '/home/cmos/ec088' (cds.lib command ignored).
+DEFINE exam2 /home/cmos/exam2
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,16): cds.lib Invalid path '/home/cmos/exam2' (cds.lib command ignored).
+DEFINE week6 /home/cmos/week6
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,17): cds.lib Invalid path '/home/cmos/week6' (cds.lib command ignored).
+DEFINE ORANGE /home/cmos/ORANGE
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,18): cds.lib Invalid path '/home/cmos/ORANGE' (cds.lib command ignored).
+DEFINE orange_problem /home/cmos/orange_problem
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,19): cds.lib Invalid path '/home/cmos/orange_problem' (cds.lib command ignored).
+DEFINE EC252 /home/cmos/EC252
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,20): cds.lib Invalid path '/home/cmos/EC252' (cds.lib command ignored).
+DEFINE Dhanya_EC340 /home/cmos/Dhanya_EC340
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,21): cds.lib Invalid path '/home/cmos/Dhanya_EC340' (cds.lib command ignored).
+DEFINE PES1UG25EC812 /home/cmos/Documents/PES1UG25EC812
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,22): cds.lib Invalid path '/home/cmos/Documents/PES1UG25EC812' (cds.lib command ignored).
+DEFINE 336 /home/cmos/336
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,24): cds.lib Invalid path '/home/cmos/336' (cds.lib command ignored).
+DEFINE mohanyt /home/vlsilab/mohanyt
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,25): cds.lib Invalid path '/home/vlsilab/mohanyt' (cds.lib command ignored).
+Recompiling... reason: checksum check failure for module worklib.ddr_perf_counters:v (VST).
+DEFINE gpdk045_sc		$STDCELL/gsclib045
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,47): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/gsclib045' (cds.lib command ignored).
+DEFINE gpdk45_iolib		$STDCELL/giolib045
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,48): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/giolib045' (cds.lib command ignored).
+DEFINE globalfoundries /home/install/FOUNDRY/globalfoundries
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,64): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries' (cds.lib command ignored).
+DEFINE gf180mcu /home/install/FOUNDRY/gf180mcu
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,65): cds.lib Invalid path '/home/install/FOUNDRY/gf180mcu' (cds.lib command ignored).
+DEFINE globalfoundries-pdk /home/install/FOUNDRY/globalfoundries-pdk
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,66): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk' (cds.lib command ignored).
+DEFINE 180MCU_SPICE_DATA /home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,67): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA' (cds.lib command ignored).
+DEFINE imported_sram_lib /home/cmos/Downloads/array_29june_new
+|
+xrun: *W,DLCPTH (/home/install/IC618/share/cdssetup/cds.lib,6): cds.lib Invalid path '/home/cmos/Downloads/array_29june_new' (cds.lib command ignored).
+DEFINE mohan11 /home/cmos/mohan11
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,5): cds.lib Invalid path '/home/cmos/mohan11' (cds.lib command ignored).
+DEFINE pes920 /home/cmos/pes920
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,6): cds.lib Invalid path '/home/cmos/pes920' (cds.lib command ignored).
+DEFINE lab /home/cmos/lab
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,7): cds.lib Invalid path '/home/cmos/lab' (cds.lib command ignored).
+DEFINE lab1 /home/cmos/lab1
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,8): cds.lib Invalid path '/home/cmos/lab1' (cds.lib command ignored).
+DEFINE labe /home/cmos/labe
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,9): cds.lib Invalid path '/home/cmos/labe' (cds.lib command ignored).
+DEFINE labebe /home/cmos/labebe
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,10): cds.lib Invalid path '/home/cmos/labebe' (cds.lib command ignored).
+DEFINE exam /home/cmos/exam
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,11): cds.lib Invalid path '/home/cmos/exam' (cds.lib command ignored).
+DEFINE aryan /home/cmos/aryan
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,12): cds.lib Invalid path '/home/cmos/aryan' (cds.lib command ignored).
+DEFINE new123 /home/cmos/new123
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,13): cds.lib Invalid path '/home/cmos/new123' (cds.lib command ignored).
+DEFINE nnm /home/cmos/nnm
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,14): cds.lib Invalid path '/home/cmos/nnm' (cds.lib command ignored).
+DEFINE ec088 /home/cmos/ec088
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,15): cds.lib Invalid path '/home/cmos/ec088' (cds.lib command ignored).
+DEFINE exam2 /home/cmos/exam2
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,16): cds.lib Invalid path '/home/cmos/exam2' (cds.lib command ignored).
+DEFINE week6 /home/cmos/week6
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,17): cds.lib Invalid path '/home/cmos/week6' (cds.lib command ignored).
+DEFINE ORANGE /home/cmos/ORANGE
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,18): cds.lib Invalid path '/home/cmos/ORANGE' (cds.lib command ignored).
+DEFINE orange_problem /home/cmos/orange_problem
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,19): cds.lib Invalid path '/home/cmos/orange_problem' (cds.lib command ignored).
+DEFINE EC252 /home/cmos/EC252
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,20): cds.lib Invalid path '/home/cmos/EC252' (cds.lib command ignored).
+DEFINE Dhanya_EC340 /home/cmos/Dhanya_EC340
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,21): cds.lib Invalid path '/home/cmos/Dhanya_EC340' (cds.lib command ignored).
+DEFINE PES1UG25EC812 /home/cmos/Documents/PES1UG25EC812
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,22): cds.lib Invalid path '/home/cmos/Documents/PES1UG25EC812' (cds.lib command ignored).
+DEFINE 336 /home/cmos/336
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,24): cds.lib Invalid path '/home/cmos/336' (cds.lib command ignored).
+DEFINE mohanyt /home/vlsilab/mohanyt
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,25): cds.lib Invalid path '/home/vlsilab/mohanyt' (cds.lib command ignored).
+DEFINE gpdk045_sc		$STDCELL/gsclib045
+|
+xmvlog: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,47): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/gsclib045' (cds.lib command ignored).
+DEFINE gpdk45_iolib		$STDCELL/giolib045
+|
+xmvlog: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,48): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/giolib045' (cds.lib command ignored).
+DEFINE globalfoundries /home/install/FOUNDRY/globalfoundries
+|
+xmvlog: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,64): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries' (cds.lib command ignored).
+DEFINE gf180mcu /home/install/FOUNDRY/gf180mcu
+|
+xmvlog: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,65): cds.lib Invalid path '/home/install/FOUNDRY/gf180mcu' (cds.lib command ignored).
+DEFINE globalfoundries-pdk /home/install/FOUNDRY/globalfoundries-pdk
+|
+xmvlog: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,66): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk' (cds.lib command ignored).
+DEFINE 180MCU_SPICE_DATA /home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA
+|
+xmvlog: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,67): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA' (cds.lib command ignored).
+DEFINE imported_sram_lib /home/cmos/Downloads/array_29june_new
+|
+xmvlog: *W,DLCPTH (/home/install/IC618/share/cdssetup/cds.lib,6): cds.lib Invalid path '/home/cmos/Downloads/array_29june_new' (cds.lib command ignored).
+DEFINE mohan11 /home/cmos/mohan11
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,5): cds.lib Invalid path '/home/cmos/mohan11' (cds.lib command ignored).
+DEFINE pes920 /home/cmos/pes920
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,6): cds.lib Invalid path '/home/cmos/pes920' (cds.lib command ignored).
+DEFINE lab /home/cmos/lab
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,7): cds.lib Invalid path '/home/cmos/lab' (cds.lib command ignored).
+DEFINE lab1 /home/cmos/lab1
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,8): cds.lib Invalid path '/home/cmos/lab1' (cds.lib command ignored).
+DEFINE labe /home/cmos/labe
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,9): cds.lib Invalid path '/home/cmos/labe' (cds.lib command ignored).
+DEFINE labebe /home/cmos/labebe
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,10): cds.lib Invalid path '/home/cmos/labebe' (cds.lib command ignored).
+DEFINE exam /home/cmos/exam
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,11): cds.lib Invalid path '/home/cmos/exam' (cds.lib command ignored).
+DEFINE aryan /home/cmos/aryan
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,12): cds.lib Invalid path '/home/cmos/aryan' (cds.lib command ignored).
+DEFINE new123 /home/cmos/new123
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,13): cds.lib Invalid path '/home/cmos/new123' (cds.lib command ignored).
+DEFINE nnm /home/cmos/nnm
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,14): cds.lib Invalid path '/home/cmos/nnm' (cds.lib command ignored).
+DEFINE ec088 /home/cmos/ec088
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,15): cds.lib Invalid path '/home/cmos/ec088' (cds.lib command ignored).
+DEFINE exam2 /home/cmos/exam2
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,16): cds.lib Invalid path '/home/cmos/exam2' (cds.lib command ignored).
+DEFINE week6 /home/cmos/week6
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,17): cds.lib Invalid path '/home/cmos/week6' (cds.lib command ignored).
+DEFINE ORANGE /home/cmos/ORANGE
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,18): cds.lib Invalid path '/home/cmos/ORANGE' (cds.lib command ignored).
+DEFINE orange_problem /home/cmos/orange_problem
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,19): cds.lib Invalid path '/home/cmos/orange_problem' (cds.lib command ignored).
+DEFINE EC252 /home/cmos/EC252
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,20): cds.lib Invalid path '/home/cmos/EC252' (cds.lib command ignored).
+DEFINE Dhanya_EC340 /home/cmos/Dhanya_EC340
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,21): cds.lib Invalid path '/home/cmos/Dhanya_EC340' (cds.lib command ignored).
+DEFINE PES1UG25EC812 /home/cmos/Documents/PES1UG25EC812
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,22): cds.lib Invalid path '/home/cmos/Documents/PES1UG25EC812' (cds.lib command ignored).
+DEFINE 336 /home/cmos/336
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,24): cds.lib Invalid path '/home/cmos/336' (cds.lib command ignored).
+DEFINE mohanyt /home/vlsilab/mohanyt
+|
+xmvlog: *W,DLCPTH (/home/cmos/cds.lib,25): cds.lib Invalid path '/home/vlsilab/mohanyt' (cds.lib command ignored).
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 27
+DEFINE gpdk045_sc		$STDCELL/gsclib045
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,47): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/gsclib045' (cds.lib command ignored).
+DEFINE gpdk45_iolib		$STDCELL/giolib045
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,48): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/giolib045' (cds.lib command ignored).
+DEFINE globalfoundries /home/install/FOUNDRY/globalfoundries
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,64): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries' (cds.lib command ignored).
+DEFINE gf180mcu /home/install/FOUNDRY/gf180mcu
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,65): cds.lib Invalid path '/home/install/FOUNDRY/gf180mcu' (cds.lib command ignored).
+DEFINE globalfoundries-pdk /home/install/FOUNDRY/globalfoundries-pdk
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,66): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk' (cds.lib command ignored).
+DEFINE 180MCU_SPICE_DATA /home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,67): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA' (cds.lib command ignored).
+DEFINE imported_sram_lib /home/cmos/Downloads/array_29june_new
+|
+xrun: *W,DLCPTH (/home/install/IC618/share/cdssetup/cds.lib,6): cds.lib Invalid path '/home/cmos/Downloads/array_29june_new' (cds.lib command ignored).
+DEFINE mohan11 /home/cmos/mohan11
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,5): cds.lib Invalid path '/home/cmos/mohan11' (cds.lib command ignored).
+DEFINE pes920 /home/cmos/pes920
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,6): cds.lib Invalid path '/home/cmos/pes920' (cds.lib command ignored).
+DEFINE lab /home/cmos/lab
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,7): cds.lib Invalid path '/home/cmos/lab' (cds.lib command ignored).
+DEFINE lab1 /home/cmos/lab1
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,8): cds.lib Invalid path '/home/cmos/lab1' (cds.lib command ignored).
+DEFINE labe /home/cmos/labe
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,9): cds.lib Invalid path '/home/cmos/labe' (cds.lib command ignored).
+DEFINE labebe /home/cmos/labebe
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,10): cds.lib Invalid path '/home/cmos/labebe' (cds.lib command ignored).
+DEFINE exam /home/cmos/exam
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,11): cds.lib Invalid path '/home/cmos/exam' (cds.lib command ignored).
+DEFINE aryan /home/cmos/aryan
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,12): cds.lib Invalid path '/home/cmos/aryan' (cds.lib command ignored).
+DEFINE new123 /home/cmos/new123
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,13): cds.lib Invalid path '/home/cmos/new123' (cds.lib command ignored).
+DEFINE nnm /home/cmos/nnm
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,14): cds.lib Invalid path '/home/cmos/nnm' (cds.lib command ignored).
+DEFINE ec088 /home/cmos/ec088
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,15): cds.lib Invalid path '/home/cmos/ec088' (cds.lib command ignored).
+DEFINE exam2 /home/cmos/exam2
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,16): cds.lib Invalid path '/home/cmos/exam2' (cds.lib command ignored).
+DEFINE week6 /home/cmos/week6
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,17): cds.lib Invalid path '/home/cmos/week6' (cds.lib command ignored).
+DEFINE ORANGE /home/cmos/ORANGE
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,18): cds.lib Invalid path '/home/cmos/ORANGE' (cds.lib command ignored).
+DEFINE orange_problem /home/cmos/orange_problem
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,19): cds.lib Invalid path '/home/cmos/orange_problem' (cds.lib command ignored).
+DEFINE EC252 /home/cmos/EC252
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,20): cds.lib Invalid path '/home/cmos/EC252' (cds.lib command ignored).
+DEFINE Dhanya_EC340 /home/cmos/Dhanya_EC340
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,21): cds.lib Invalid path '/home/cmos/Dhanya_EC340' (cds.lib command ignored).
+DEFINE PES1UG25EC812 /home/cmos/Documents/PES1UG25EC812
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,22): cds.lib Invalid path '/home/cmos/Documents/PES1UG25EC812' (cds.lib command ignored).
+DEFINE 336 /home/cmos/336
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,24): cds.lib Invalid path '/home/cmos/336' (cds.lib command ignored).
+DEFINE mohanyt /home/vlsilab/mohanyt
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,25): cds.lib Invalid path '/home/vlsilab/mohanyt' (cds.lib command ignored).
+DEFINE gpdk045_sc		$STDCELL/gsclib045
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,47): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/gsclib045' (cds.lib command ignored).
+DEFINE gpdk45_iolib		$STDCELL/giolib045
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,48): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/giolib045' (cds.lib command ignored).
+DEFINE globalfoundries /home/install/FOUNDRY/globalfoundries
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,64): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries' (cds.lib command ignored).
+DEFINE gf180mcu /home/install/FOUNDRY/gf180mcu
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,65): cds.lib Invalid path '/home/install/FOUNDRY/gf180mcu' (cds.lib command ignored).
+DEFINE globalfoundries-pdk /home/install/FOUNDRY/globalfoundries-pdk
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,66): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk' (cds.lib command ignored).
+DEFINE 180MCU_SPICE_DATA /home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA
+|
+xrun: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,67): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA' (cds.lib command ignored).
+DEFINE imported_sram_lib /home/cmos/Downloads/array_29june_new
+|
+xrun: *W,DLCPTH (/home/install/IC618/share/cdssetup/cds.lib,6): cds.lib Invalid path '/home/cmos/Downloads/array_29june_new' (cds.lib command ignored).
+DEFINE mohan11 /home/cmos/mohan11
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,5): cds.lib Invalid path '/home/cmos/mohan11' (cds.lib command ignored).
+DEFINE pes920 /home/cmos/pes920
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,6): cds.lib Invalid path '/home/cmos/pes920' (cds.lib command ignored).
+DEFINE lab /home/cmos/lab
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,7): cds.lib Invalid path '/home/cmos/lab' (cds.lib command ignored).
+DEFINE lab1 /home/cmos/lab1
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,8): cds.lib Invalid path '/home/cmos/lab1' (cds.lib command ignored).
+DEFINE labe /home/cmos/labe
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,9): cds.lib Invalid path '/home/cmos/labe' (cds.lib command ignored).
+DEFINE labebe /home/cmos/labebe
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,10): cds.lib Invalid path '/home/cmos/labebe' (cds.lib command ignored).
+DEFINE exam /home/cmos/exam
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,11): cds.lib Invalid path '/home/cmos/exam' (cds.lib command ignored).
+DEFINE aryan /home/cmos/aryan
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,12): cds.lib Invalid path '/home/cmos/aryan' (cds.lib command ignored).
+DEFINE new123 /home/cmos/new123
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,13): cds.lib Invalid path '/home/cmos/new123' (cds.lib command ignored).
+DEFINE nnm /home/cmos/nnm
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,14): cds.lib Invalid path '/home/cmos/nnm' (cds.lib command ignored).
+DEFINE ec088 /home/cmos/ec088
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,15): cds.lib Invalid path '/home/cmos/ec088' (cds.lib command ignored).
+DEFINE exam2 /home/cmos/exam2
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,16): cds.lib Invalid path '/home/cmos/exam2' (cds.lib command ignored).
+DEFINE week6 /home/cmos/week6
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,17): cds.lib Invalid path '/home/cmos/week6' (cds.lib command ignored).
+DEFINE ORANGE /home/cmos/ORANGE
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,18): cds.lib Invalid path '/home/cmos/ORANGE' (cds.lib command ignored).
+DEFINE orange_problem /home/cmos/orange_problem
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,19): cds.lib Invalid path '/home/cmos/orange_problem' (cds.lib command ignored).
+DEFINE EC252 /home/cmos/EC252
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,20): cds.lib Invalid path '/home/cmos/EC252' (cds.lib command ignored).
+DEFINE Dhanya_EC340 /home/cmos/Dhanya_EC340
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,21): cds.lib Invalid path '/home/cmos/Dhanya_EC340' (cds.lib command ignored).
+DEFINE PES1UG25EC812 /home/cmos/Documents/PES1UG25EC812
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,22): cds.lib Invalid path '/home/cmos/Documents/PES1UG25EC812' (cds.lib command ignored).
+DEFINE 336 /home/cmos/336
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,24): cds.lib Invalid path '/home/cmos/336' (cds.lib command ignored).
+DEFINE mohanyt /home/vlsilab/mohanyt
+|
+xrun: *W,DLCPTH (/home/cmos/cds.lib,25): cds.lib Invalid path '/home/vlsilab/mohanyt' (cds.lib command ignored).
+DEFINE gpdk045_sc		$STDCELL/gsclib045
+|
+xmelab: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,47): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/gsclib045' (cds.lib command ignored).
+DEFINE gpdk45_iolib		$STDCELL/giolib045
+|
+xmelab: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,48): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/giolib045' (cds.lib command ignored).
+DEFINE globalfoundries /home/install/FOUNDRY/globalfoundries
+|
+xmelab: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,64): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries' (cds.lib command ignored).
+DEFINE gf180mcu /home/install/FOUNDRY/gf180mcu
+|
+xmelab: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,65): cds.lib Invalid path '/home/install/FOUNDRY/gf180mcu' (cds.lib command ignored).
+DEFINE globalfoundries-pdk /home/install/FOUNDRY/globalfoundries-pdk
+|
+xmelab: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,66): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk' (cds.lib command ignored).
+DEFINE 180MCU_SPICE_DATA /home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA
+|
+xmelab: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,67): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA' (cds.lib command ignored).
+DEFINE imported_sram_lib /home/cmos/Downloads/array_29june_new
+|
+xmelab: *W,DLCPTH (/home/install/IC618/share/cdssetup/cds.lib,6): cds.lib Invalid path '/home/cmos/Downloads/array_29june_new' (cds.lib command ignored).
+DEFINE mohan11 /home/cmos/mohan11
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,5): cds.lib Invalid path '/home/cmos/mohan11' (cds.lib command ignored).
+DEFINE pes920 /home/cmos/pes920
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,6): cds.lib Invalid path '/home/cmos/pes920' (cds.lib command ignored).
+DEFINE lab /home/cmos/lab
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,7): cds.lib Invalid path '/home/cmos/lab' (cds.lib command ignored).
+DEFINE lab1 /home/cmos/lab1
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,8): cds.lib Invalid path '/home/cmos/lab1' (cds.lib command ignored).
+DEFINE labe /home/cmos/labe
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,9): cds.lib Invalid path '/home/cmos/labe' (cds.lib command ignored).
+DEFINE labebe /home/cmos/labebe
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,10): cds.lib Invalid path '/home/cmos/labebe' (cds.lib command ignored).
+DEFINE exam /home/cmos/exam
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,11): cds.lib Invalid path '/home/cmos/exam' (cds.lib command ignored).
+DEFINE aryan /home/cmos/aryan
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,12): cds.lib Invalid path '/home/cmos/aryan' (cds.lib command ignored).
+DEFINE new123 /home/cmos/new123
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,13): cds.lib Invalid path '/home/cmos/new123' (cds.lib command ignored).
+DEFINE nnm /home/cmos/nnm
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,14): cds.lib Invalid path '/home/cmos/nnm' (cds.lib command ignored).
+DEFINE ec088 /home/cmos/ec088
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,15): cds.lib Invalid path '/home/cmos/ec088' (cds.lib command ignored).
+DEFINE exam2 /home/cmos/exam2
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,16): cds.lib Invalid path '/home/cmos/exam2' (cds.lib command ignored).
+DEFINE week6 /home/cmos/week6
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,17): cds.lib Invalid path '/home/cmos/week6' (cds.lib command ignored).
+DEFINE ORANGE /home/cmos/ORANGE
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,18): cds.lib Invalid path '/home/cmos/ORANGE' (cds.lib command ignored).
+DEFINE orange_problem /home/cmos/orange_problem
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,19): cds.lib Invalid path '/home/cmos/orange_problem' (cds.lib command ignored).
+DEFINE EC252 /home/cmos/EC252
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,20): cds.lib Invalid path '/home/cmos/EC252' (cds.lib command ignored).
+DEFINE Dhanya_EC340 /home/cmos/Dhanya_EC340
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,21): cds.lib Invalid path '/home/cmos/Dhanya_EC340' (cds.lib command ignored).
+DEFINE PES1UG25EC812 /home/cmos/Documents/PES1UG25EC812
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,22): cds.lib Invalid path '/home/cmos/Documents/PES1UG25EC812' (cds.lib command ignored).
+DEFINE 336 /home/cmos/336
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,24): cds.lib Invalid path '/home/cmos/336' (cds.lib command ignored).
+DEFINE mohanyt /home/vlsilab/mohanyt
+|
+xmelab: *W,DLCPTH (/home/cmos/cds.lib,25): cds.lib Invalid path '/home/vlsilab/mohanyt' (cds.lib command ignored).
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+		Caching library 'saed90nm' ....... Done
+	Top level design units:
+		tb_ddr
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+DEFINE gpdk045_sc		$STDCELL/gsclib045
+|
+xmvlog_cg: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,47): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/gsclib045' (cds.lib command ignored).
+DEFINE gpdk45_iolib		$STDCELL/giolib045
+|
+xmvlog_cg: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,48): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/giolib045' (cds.lib command ignored).
+DEFINE globalfoundries /home/install/FOUNDRY/globalfoundries
+|
+xmvlog_cg: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,64): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries' (cds.lib command ignored).
+DEFINE gf180mcu /home/install/FOUNDRY/gf180mcu
+|
+xmvlog_cg: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,65): cds.lib Invalid path '/home/install/FOUNDRY/gf180mcu' (cds.lib command ignored).
+DEFINE globalfoundries-pdk /home/install/FOUNDRY/globalfoundries-pdk
+|
+xmvlog_cg: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,66): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk' (cds.lib command ignored).
+DEFINE 180MCU_SPICE_DATA /home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA
+|
+xmvlog_cg: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,67): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA' (cds.lib command ignored).
+DEFINE imported_sram_lib /home/cmos/Downloads/array_29june_new
+|
+xmvlog_cg: *W,DLCPTH (/home/install/IC618/share/cdssetup/cds.lib,6): cds.lib Invalid path '/home/cmos/Downloads/array_29june_new' (cds.lib command ignored).
+DEFINE mohan11 /home/cmos/mohan11
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,5): cds.lib Invalid path '/home/cmos/mohan11' (cds.lib command ignored).
+DEFINE pes920 /home/cmos/pes920
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,6): cds.lib Invalid path '/home/cmos/pes920' (cds.lib command ignored).
+DEFINE lab /home/cmos/lab
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,7): cds.lib Invalid path '/home/cmos/lab' (cds.lib command ignored).
+DEFINE lab1 /home/cmos/lab1
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,8): cds.lib Invalid path '/home/cmos/lab1' (cds.lib command ignored).
+DEFINE labe /home/cmos/labe
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,9): cds.lib Invalid path '/home/cmos/labe' (cds.lib command ignored).
+DEFINE labebe /home/cmos/labebe
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,10): cds.lib Invalid path '/home/cmos/labebe' (cds.lib command ignored).
+DEFINE exam /home/cmos/exam
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,11): cds.lib Invalid path '/home/cmos/exam' (cds.lib command ignored).
+DEFINE aryan /home/cmos/aryan
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,12): cds.lib Invalid path '/home/cmos/aryan' (cds.lib command ignored).
+DEFINE new123 /home/cmos/new123
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,13): cds.lib Invalid path '/home/cmos/new123' (cds.lib command ignored).
+DEFINE nnm /home/cmos/nnm
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,14): cds.lib Invalid path '/home/cmos/nnm' (cds.lib command ignored).
+DEFINE ec088 /home/cmos/ec088
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,15): cds.lib Invalid path '/home/cmos/ec088' (cds.lib command ignored).
+DEFINE exam2 /home/cmos/exam2
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,16): cds.lib Invalid path '/home/cmos/exam2' (cds.lib command ignored).
+DEFINE week6 /home/cmos/week6
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,17): cds.lib Invalid path '/home/cmos/week6' (cds.lib command ignored).
+DEFINE ORANGE /home/cmos/ORANGE
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,18): cds.lib Invalid path '/home/cmos/ORANGE' (cds.lib command ignored).
+DEFINE orange_problem /home/cmos/orange_problem
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,19): cds.lib Invalid path '/home/cmos/orange_problem' (cds.lib command ignored).
+DEFINE EC252 /home/cmos/EC252
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,20): cds.lib Invalid path '/home/cmos/EC252' (cds.lib command ignored).
+DEFINE Dhanya_EC340 /home/cmos/Dhanya_EC340
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,21): cds.lib Invalid path '/home/cmos/Dhanya_EC340' (cds.lib command ignored).
+DEFINE PES1UG25EC812 /home/cmos/Documents/PES1UG25EC812
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,22): cds.lib Invalid path '/home/cmos/Documents/PES1UG25EC812' (cds.lib command ignored).
+DEFINE 336 /home/cmos/336
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,24): cds.lib Invalid path '/home/cmos/336' (cds.lib command ignored).
+DEFINE mohanyt /home/vlsilab/mohanyt
+|
+xmvlog_cg: *W,DLCPTH (/home/cmos/cds.lib,25): cds.lib Invalid path '/home/vlsilab/mohanyt' (cds.lib command ignored).
+		worklib.ddr_axi_frontend_AW32_DW64_SW8_IDW4_OFF_BITS28_MEM_BYTES1048576:v <0x7bd947b7>
+			streams:   0, words:     0
+		worklib.ddr_controller_top:v <0x16bb46ba>
+			streams:   0, words:     0
+		worklib.tb_ddr:v <0x0a78a27a>
+			streams:  60, words: 70908
+		saed90nm.DFFARX2:v <0x0d6204c4>
+			streams:   0, words:     0
+		saed90nm.AOI221X1:v <0x5e2c5566>
+			streams:   0, words:     0
+		saed90nm.MUX41X1:v <0x6be3fb42>
+			streams:   0, words:     0
+		saed90nm.SDFFASX1:v <0x373ec770>
+			streams:   0, words:     0
+		saed90nm.AOI21X1:v <0x49a3afda>
+			streams:   0, words:     0
+		saed90nm.XOR2X1:v <0x5a219cc1>
+			streams:   0, words:     0
+		saed90nm.XOR3X1:v <0x5fca2317>
+			streams:   0, words:     0
+		saed90nm.FADDX1:v <0x0bdae39d>
+			streams:   0, words:     0
+		saed90nm.HADDX1:v <0x2f92edb9>
+			streams:   0, words:     0
+		saed90nm.DFFARX1:v <0x5b67b61d>
+			streams:   0, words:     0
+		saed90nm.SDFFARX1:v <0x0d85690e>
+			streams:   0, words:     0
+		saed90nm.XNOR2X1:v <0x12fb4cef>
+			streams:   0, words:     0
+		saed90nm.OAI22X1:v <0x4d4813ad>
+			streams:   0, words:     0
+		saed90nm.AOI22X1:v <0x30834271>
+			streams:   0, words:     0
+		saed90nm.OA22X1:v <0x376334e4>
+			streams:   0, words:     0
+		saed90nm.OAI21X1:v <0x005d9884>
+			streams:   0, words:     0
+		saed90nm.AO22X1:v <0x7ff007d4>
+			streams:   0, words:     0
+		saed90nm.AOI222X1:v <0x3e56b7c6>
+			streams:   0, words:     0
+		saed90nm.OA222X1:v <0x7f376293>
+			streams:   0, words:     0
+		saed90nm.OAI222X1:v <0x70009b7a>
+			streams:   0, words:     0
+		saed90nm.AO222X1:v <0x2c828afa>
+			streams:   0, words:     0
+		saed90nm.OA221X1:v <0x04897fde>
+			streams:   0, words:     0
+		saed90nm.OAI221X1:v <0x67acc076>
+			streams:   0, words:     0
+		saed90nm.MUX21X1:v <0x1275ea9d>
+			streams:   0, words:     0
+		saed90nm.OA21X1:v <0x1ca66a94>
+			streams:   0, words:     0
+		saed90nm.AO21X1:v <0x6c42164c>
+			streams:   0, words:     0
+		saed90nm.AO221X1:v <0x7bcd3214>
+			streams:   0, words:     0
+		saed90nm.SDFFARX1:v <0x3184c3e6>
+			streams:   0, words:     0
+		saed90nm.DFFARX1:v <0x76bdc75e>
+			streams:   0, words:     0
+		saed90nm.MUX21X1:v <0x7518b4b1>
+			streams:   0, words:     0
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                    Instances  Unique
+		Modules:                32404      63
+		UDPs:                   74037       7
+		Primitives:            133910       9
+		Timing outputs:         37433      42
+		Registers:               4574      71
+		Scalar wires:           62052       -
+		Expanded wires:           286      17
+		Always blocks:              2       2
+		Initial blocks:            27      27
+		Cont. assignments:          0       9
+		Pseudo assignments:        23      23
+		Timing checks:            140       -
+		Sparse arrays:              2       -
+		Simulation timescale:     1ps
+	Writing initial simulation snapshot: worklib.tb_ddr:v
+DEFINE gpdk045_sc		$STDCELL/gsclib045
+|
+xmsim: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,47): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/gsclib045' (cds.lib command ignored).
+DEFINE gpdk45_iolib		$STDCELL/giolib045
+|
+xmsim: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,48): cds.lib Invalid path '/home/install/FOUNDRY/stdcell/giolib045' (cds.lib command ignored).
+DEFINE globalfoundries /home/install/FOUNDRY/globalfoundries
+|
+xmsim: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,64): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries' (cds.lib command ignored).
+DEFINE gf180mcu /home/install/FOUNDRY/gf180mcu
+|
+xmsim: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,65): cds.lib Invalid path '/home/install/FOUNDRY/gf180mcu' (cds.lib command ignored).
+DEFINE globalfoundries-pdk /home/install/FOUNDRY/globalfoundries-pdk
+|
+xmsim: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,66): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk' (cds.lib command ignored).
+DEFINE 180MCU_SPICE_DATA /home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA
+|
+xmsim: *W,DLCPTH (/home/install/FOUNDRY/cds.lib,67): cds.lib Invalid path '/home/install/FOUNDRY/globalfoundries-pdk/models/ngspice/testing/180MCU_SPICE_DATA' (cds.lib command ignored).
+DEFINE imported_sram_lib /home/cmos/Downloads/array_29june_new
+|
+xmsim: *W,DLCPTH (/home/install/IC618/share/cdssetup/cds.lib,6): cds.lib Invalid path '/home/cmos/Downloads/array_29june_new' (cds.lib command ignored).
+DEFINE mohan11 /home/cmos/mohan11
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,5): cds.lib Invalid path '/home/cmos/mohan11' (cds.lib command ignored).
+DEFINE pes920 /home/cmos/pes920
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,6): cds.lib Invalid path '/home/cmos/pes920' (cds.lib command ignored).
+DEFINE lab /home/cmos/lab
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,7): cds.lib Invalid path '/home/cmos/lab' (cds.lib command ignored).
+DEFINE lab1 /home/cmos/lab1
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,8): cds.lib Invalid path '/home/cmos/lab1' (cds.lib command ignored).
+DEFINE labe /home/cmos/labe
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,9): cds.lib Invalid path '/home/cmos/labe' (cds.lib command ignored).
+DEFINE labebe /home/cmos/labebe
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,10): cds.lib Invalid path '/home/cmos/labebe' (cds.lib command ignored).
+DEFINE exam /home/cmos/exam
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,11): cds.lib Invalid path '/home/cmos/exam' (cds.lib command ignored).
+DEFINE aryan /home/cmos/aryan
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,12): cds.lib Invalid path '/home/cmos/aryan' (cds.lib command ignored).
+DEFINE new123 /home/cmos/new123
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,13): cds.lib Invalid path '/home/cmos/new123' (cds.lib command ignored).
+DEFINE nnm /home/cmos/nnm
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,14): cds.lib Invalid path '/home/cmos/nnm' (cds.lib command ignored).
+DEFINE ec088 /home/cmos/ec088
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,15): cds.lib Invalid path '/home/cmos/ec088' (cds.lib command ignored).
+DEFINE exam2 /home/cmos/exam2
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,16): cds.lib Invalid path '/home/cmos/exam2' (cds.lib command ignored).
+DEFINE week6 /home/cmos/week6
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,17): cds.lib Invalid path '/home/cmos/week6' (cds.lib command ignored).
+DEFINE ORANGE /home/cmos/ORANGE
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,18): cds.lib Invalid path '/home/cmos/ORANGE' (cds.lib command ignored).
+DEFINE orange_problem /home/cmos/orange_problem
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,19): cds.lib Invalid path '/home/cmos/orange_problem' (cds.lib command ignored).
+DEFINE EC252 /home/cmos/EC252
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,20): cds.lib Invalid path '/home/cmos/EC252' (cds.lib command ignored).
+DEFINE Dhanya_EC340 /home/cmos/Dhanya_EC340
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,21): cds.lib Invalid path '/home/cmos/Dhanya_EC340' (cds.lib command ignored).
+DEFINE PES1UG25EC812 /home/cmos/Documents/PES1UG25EC812
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,22): cds.lib Invalid path '/home/cmos/Documents/PES1UG25EC812' (cds.lib command ignored).
+DEFINE 336 /home/cmos/336
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,24): cds.lib Invalid path '/home/cmos/336' (cds.lib command ignored).
+DEFINE mohanyt /home/vlsilab/mohanyt
+|
+xmsim: *W,DLCPTH (/home/cmos/cds.lib,25): cds.lib Invalid path '/home/vlsilab/mohanyt' (cds.lib command ignored).
+Loading snapshot worklib.tb_ddr:v .................... Done
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves_gls -shm -default
+Created default SHM database waves_gls
+xcelium> probe -create tb_ddr -depth all -all -database waves_gls
+xmsim: *W,PRHOPT: The design contains optimized signals. To improve simulation performance these signals are excluded.
+Created probe 1
+xcelium> run
+xmsim: *W,PRUASZ: Unpacked array at "tb_ddr.mem" of 131072 elements exceeds limit of 16384 - not probed
+ Use 'probe -create -unpacked 131072 tb_ddr.mem' or 'setenv SHM_UNPACKED_LIMIT 131072' to adjust limit.
+xmsim: *W,PRUASZ: Unpacked array at "tb_ddr.shadow" of 131072 elements exceeds limit of 16384 - not probed
+ Use 'probe -create -unpacked 131072 tb_ddr.shadow' or 'setenv SHM_UNPACKED_LIMIT 131072' to adjust limit.
+[22425000] 1. init done after 2238 cycles
+[23070000] 2. single-beat write/read done
+[23690000] 3. 8-beat burst done
+[25670000] 4. row-conflict traffic done
+[26340000] 5. second bank done
+[27160000] 6. partial write done
+[27241000] 7. counters: row hits 34, misses 2, conflicts 4
+--------------------------------------------------------
+ DRAM commands: ACT 6  RD 24  WR 16  PRE 4  REF 0
+ checks 32, errors 0, model errors 0
+ RESULT: PASS
+--------------------------------------------------------
+Simulation complete via $finish(1) at time 27435 NS + 0
+./tb/tb_ddr.v:338         $finish;
+xcelium> exit
+TOOL:	xrun(64)	22.09-s003: Exiting on Nov 11, 2026 at 16:40:45 IST  (total: 00:00:48)

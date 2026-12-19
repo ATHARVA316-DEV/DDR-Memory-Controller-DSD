@@ -1,0 +1,21 @@
+# Simulation dumps and waveform databases (tb_ddr_gls.vcd is >1 GB)
+*.vcd
+*.shm/
+
+# Cadence Xcelium / SimVision / Genus generated caches and tool state
+xcelium.d/
+cov_work/
+fv/
+.simvision/
+.rs_cmos.tstamp
+*.sdf.X
+*.key
+*.history
+/genus.cmd*
+/genus.log*
+/ddr_cadence/genus.cmd*
+/ddr_cadence/genus.log*
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
