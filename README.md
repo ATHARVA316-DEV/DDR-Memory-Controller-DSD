@@ -12,12 +12,7 @@ Verified across **RTL**, **functional gate-level**, and **SDF-annotated gate-lev
 ---
 
 ## Project Summary
-
-<!-- Upload your summary image (e.g., into docs/ or drag-and-drop it in the GitHub editor) and replace the blockquote below with:
-![DDR4 Memory Controller Summary](docs/summary.png)
--->
-
-> **Summary image placeholder** — Upload your summary graphic/poster here (or commit it to `docs/summary.png`) and replace this line with `![DDR4 Memory Controller Summary](docs/summary.png)`.
+<img width="1728" height="2304" alt="Gemini_Generated_Image_d5a597d5a1c65ec6" src="https://github.com/user-attachments/assets/963ed0d0-e49f-457b-9a01-954c3cfc77b3" />
 
 ---
 
